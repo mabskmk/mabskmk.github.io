@@ -325,9 +325,9 @@ let anotheRNG=(Math.floor(Math.random()*10)+1)
 	if (rng==1) {myLabel='Mugenize playlist',youtube="videoseries?si=2ZMgE207rmPLtDGF&amp;list=PLwmmiI53xsNSYw7zpYJztCY58nKnvMh9-&index="+anotheRNG ,link='www.youtube.com/playlist?list=PLwmmiI53xsNSYw7zpYJztCY58nKnvMh9-';}
 	if (rng==2) {myLabel='Mugen community videos',youtube="videoseries?si=oqow6my_GV8l5n-y&amp;list=PLwmmiI53xsNQsutr_aFPXdNxuCh8xuYAW&index="+anotheRNG ,link='www.youtube.com/playlist?list=PLwmmiI53xsNQsutr_aFPXdNxuCh8xuYAW';}
 	if (rng==3) {myLabel='GaMeS',youtube="videoseries?si=Jq4dbVss0i5wgg1_&amp;list=PLwmmiI53xsNS2p5bVRnEMvTK7A54VZ8GA&index="+anotheRNG ,link='www.youtube.com/playlist?list=PLwmmiI53xsNS2p5bVRnEMvTK7A54VZ8GA';}
-	if (rng==4) {myLabel='Cinema',youtube="videoseries?si=w07VQ4Vt-E0CpyFp&amp;list=PLwmmiI53xsNQlEEWr2XpDDa7Qi0TSjNxJ&index="+anotheRNG ,link='www.youtube.com/playlist?list=PLwmmiI53xsNQlEEWr2XpDDa7Qi0TSjNxJ';}
-	if (rng==5) {myLabel='FAVs',youtube="videoseries?si=JRDXxGQiVaqONwNq&amp;list=PLwmmiI53xsNTAnaBZXJfYuYRTtKgH58oV&index="+anotheRNG ,link='www.youtube.com/playlist?list=PLwmmiI53xsNTAnaBZXJfYuYRTtKgH58oV';}
-	if (rng==6) {myLabel='Following playlist',youtube="videoseries?si=63o-JDeYPi4X4Tai&amp;list=PLwmmiI53xsNRl0wVykp6pZ5zg_6JPgY1U&index="+anotheRNG ,link='www.youtube.com/playlist?list=PLwmmiI53xsNRl0wVykp6pZ5zg_6JPgY1U';}
+	if (rng==4) {myLabel='Cinema',youtube="videoseries?si=w07VQ4Vt-E0CpyFp&amp&list=PLwmmiI53xsNQlEEWr2XpDDa7Qi0TSjNxJ&index="+anotheRNG ,link='www.youtube.com/playlist?list=PLwmmiI53xsNQlEEWr2XpDDa7Qi0TSjNxJ';}
+	if (rng==5) {myLabel='FAVs',youtube="videoseries?si=JRDXxGQiVaqONwNq&list=PLwmmiI53xsNTAnaBZXJfYuYRTtKgH58oV&index="+anotheRNG ,link='www.youtube.com/playlist?list=PLwmmiI53xsNTAnaBZXJfYuYRTtKgH58oV';}
+	if (rng==6) {myLabel='Following playlist',youtube="videoseries?si=63o-JDeYPi4X4Tai&list=PLwmmiI53xsNRl0wVykp6pZ5zg_6JPgY1U&index="+anotheRNG ,link='www.youtube.com/playlist?list=PLwmmiI53xsNRl0wVykp6pZ5zg_6JPgY1U';}
 break;
 case 3:
 myLabel='Check out the 66th place in MAGMML2',youtube='zSFWH5X9K_Y?si=oPb63hYxItrSzeOP',link='magmmlcontest.com/wiki/index.php/Chomp_Man_(stage)',bannerHtml='www.sprites-inc.co.uk',bannerImg='i.imgur.com/RqfqBg1.png'
