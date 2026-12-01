@@ -366,7 +366,7 @@ rng=(Math.floor(Math.random()*16));
 	if (rng==15) {bannerHtml='imgur.com/vugh2if';bannerImg='i.imgur.com/vugh2if.png';}
 }
 
-if ( youtube!=='' ) { prefix='youtube',sufix=youtube+"&autoplay=1&mute=1";}
+if ( youtube!=='' ) { prefix='youtube',sufix=youtube+"&autoplay=0&mute=1";}
 if ( bitchute!=='') { prefix='bitchute',sufix=bitchute;}
 
 document.getElementById('videoshowcase').innerHTML="<iframe src=https://www."+prefix+".com/embed/"+sufix+" width='500'   height='300' frameborder='0' title="+myLabel+"></iframe><br><a target='_blank' href=https://"+link+"><img src='https://i.imgur.com/FZ2erTD.gif'> <b>"+myLabel+"</b></a>"
