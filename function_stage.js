@@ -24,7 +24,7 @@ let bannerHtml	='';
 let bannerImg	='';
 let ytVid		='';
 let ytPreview	='';
-let sufix		='?autoplay=1&mute=1';
+let sufix		='?autoplay=0&mute=1';
 
 /*
 stgCat
@@ -845,7 +845,7 @@ rng=(Math.floor(Math.random()*15));
 	if (rng==13) {bannerHtml='sites.google.com/view/gemeos-dos-jogos/mugen';bannerImg='i.imgur.com/SoebPHW.png';}
 	if (rng==14) {bannerHtml='twitter.com/Zanmyo';bannerImg='i.imgur.com/qV3Q36A.gif';}
 }
-if (ytVid.length > 15) {sufix='&autoplay=1&mute=1';}
+if (ytVid.length > 15) {sufix='&autoplay=0&mute=1';}
 if (ytVid == '' && ytPreview != '') {ytVid=ytPreview;}
 if (ytVid.length < 15 && ytPreview == '') {ytPreview=ytVid;}
 	
@@ -876,7 +876,7 @@ if ( (zpoints==0) || (playerOne[0] >= zpoints) || isHalloween ) {
 		document.getElementById('videoshowcase').innerHTML="<img src=https://i.imgur.com/"+imgur+" title="+mydiv+" height='300'><br>STAGE ("+numero+"): <b>"+mydiv+"</b> <a target='_blank' href=https://drive.google.com/uc?id="+gdrv+"><img src=https://i.imgur.com/pJFCm25.png title=STG_"+mydiv+"></a><br>"
 	}
 } else {
-		document.getElementById('videoshowcase').innerHTML="<iframe src=https://www.youtube.com/embed/qJIqX-xC9Kg?autoplay=1&mute=1 width='500' height='300' frameborder='0'></iframe><br>Full-Game: <b>Alex Kidd in Trouble</b> <a target='_blank' href=https://drive.google.com/uc?id=1uFeKO9CSsbqvFkq0lcN-aU8p5ASsVcBQ><img src=https://i.imgur.com/pJFCm25.png title='Alex Kidd in Trouble'></a>"
+		document.getElementById('videoshowcase').innerHTML="<iframe src=https://www.youtube.com/embed/qJIqX-xC9Kg?autoplay=0&mute=1 width='500' height='300' frameborder='0'></iframe><br>Full-Game: <b>Alex Kidd in Trouble</b> <a target='_blank' href=https://drive.google.com/uc?id=1uFeKO9CSsbqvFkq0lcN-aU8p5ASsVcBQ><img src=https://i.imgur.com/pJFCm25.png title='Alex Kidd in Trouble'></a>"
 }
 document.getElementById('banner').innerHTML="<a target='_blank' href=https://"+bannerHtml+"><img src=https://"+bannerImg+"></a>";
 break;
