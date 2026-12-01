@@ -27,7 +27,7 @@ let bannerHtml	='';
 let bannerImg	='';
 let ytVid		='';
 let ytPreview	='';
-let sufix		='?autoplay=1&mute=1';
+let sufix		='?autoplay=0&mute=1';
 
 switch (numero) {
 
@@ -237,7 +237,7 @@ break;
 case 21:
 mydiv='Sarlacc',imgur='7o6fJVg',imgur9='gyRJXEY.png',game='Star Wars',ctype='Boss',lastupdate='03/08/12',gdrv='1zOk5tBPfYPP5a7siNJxitX4fmPmek5pg';
 rng=(Math.floor(Math.random()*6));
-	if (rng==0) {ytVid='PUZi6vZB_RE?si=FjfOwwo0CFaFrdVV&start=25&end=75';sufix='&autoplay=1&mute=1';} //@tenshihinanawi1643
+	if (rng==0) {ytVid='PUZi6vZB_RE?si=FjfOwwo0CFaFrdVV&start=25&end=75';} //@tenshihinanawi1643
 	if (rng==1) {ytVid='DhZE1l2KTPE';} //@JackSweg	
 	if (rng==2) {ytVid='qTylfMYuhsA';} //@DCKnuxSADXMUGENAndMore
 	if (rng==3) {ytVid='IyrLlm4j-50?si=GeWmbaUb_BuoCFIH&start=12&end=62';} //@jewelmen10mugen87
@@ -251,7 +251,7 @@ break;
 case 19:
 mydiv='the-Destroyer',imgur='7dpm5WZ',imgur9='NFG64YW.gif',game='Terraria',ctype='Bonus',lastupdate='02/06/15',gdrv='1yBtTASmCRApkCNeKmYbmdLX1JW_a8JlX',bannerHtml='terraria.org',bannerImg='i.imgur.com/z4fwWXe.jpg';
 rng=(Math.floor(Math.random()*2));
-	if (rng==0) {ytVid='9KJGQkJ9SGE?si=tADnQnJ8bK7KWG4o&start=75&end=125';sufix='&autoplay=1&mute=1';} //@99Two3Eight12
+	if (rng==0) {ytVid='9KJGQkJ9SGE?si=tADnQnJ8bK7KWG4o&start=75&end=125';} //@99Two3Eight12
 	if (rng==1) {ytVid='aCyn7Aa_Qus';} //@francis_arachea
 break;
 case 18:
@@ -295,9 +295,9 @@ break;
 case 11:
 mydiv='Garekky',imgur='k7iIk5C',imgur9='uY6BnSd.png',game='Makeruna Makendo 2',ctype='Bonus',lastupdate='15/07/12',gdrv='1a-d4pNJ4F3VO3LA6CzVVgD-DMJbG04AP'
 rng=(Math.floor(Math.random()*3));
-	if (rng==0) {ytVid='x3cxVQS4As0?si=vB0qzrE1IOnHU2Xe&start=20&end=70';sufix='&autoplay=1&mute=1';} //@sonicadam2
-	if (rng==1) {ytVid='lqz77X65QrQ?si=a15bJfmPyTGWAz06&start=25&end=75';sufix='&autoplay=1&mute=1';} //@spidermastermind100
-	if (rng==2) {ytVid='jfgolZIE6kM?si=I5ZZpTQlyggpIziP&start=30&end=80';sufix='&autoplay=1&mute=1';} //@spidermastermind100
+	if (rng==0) {ytVid='x3cxVQS4As0?si=vB0qzrE1IOnHU2Xe&start=20&end=70';} //@sonicadam2
+	if (rng==1) {ytVid='lqz77X65QrQ?si=a15bJfmPyTGWAz06&start=25&end=75';} //@spidermastermind100
+	if (rng==2) {ytVid='jfgolZIE6kM?si=I5ZZpTQlyggpIziP&start=30&end=80';} //@spidermastermind100
 break;
 case 10:
 mydiv='Captain_Kido',imgur='0IaKgex',imgur9='XQkb69u.png',game='Parotte Fighters',ctype='Char',lastupdate='18/10/11',gdrv='1hjHAwkdngFnmEBSsMlllFSPHKbQJr_u8'
@@ -395,7 +395,7 @@ rng=(Math.floor(Math.random()*15));
 	if (rng==13) {bannerHtml='sites.google.com/view/gemeos-dos-jogos/mugen';bannerImg='i.imgur.com/SoebPHW.png';}
 	if (rng==14) {bannerHtml='twitter.com/Zanmyo';bannerImg='i.imgur.com/qV3Q36A.gif';}
 }
-if (ytVid.length > 15) {sufix='&autoplay=1&mute=1';}
+if (ytVid.length > 15) {sufix='&autoplay=0&mute=1';}
 if (ytVid == '' && ytPreview != '') {ytVid=ytPreview;}
 if (ytVid.length < 15 && ytPreview == '') {ytPreview=ytVid;}
 
@@ -427,7 +427,7 @@ if ( (zpoints==0) || (playerOne[0] >= zpoints) || isHalloween ) {
 } else {
 	rng=(Math.floor(Math.random()*2));
 		if (rng==0) { document.getElementById('videoshowcase').innerHTML="<iframe src=https://www.youtube.com/embed/3glPmy2zyBk?si=pXZI2xQ4Ltr8MLE_&start=244&end=294&autoplay=1&mute=1 width='500' height='300' frameborder='0'></iframe><br>Full-Game: <b>Steel Warriors</b> <a target='_blank' href=https://drive.google.com/uc?id=16hXJNPKyTcNZZYhe7dZ6agLkFXNgw3Pm><img src=https://i.imgur.com/pJFCm25.png title='Steel Warriors'></a>" ;}
-		if (rng==1) { document.getElementById('videoshowcase').innerHTML="<iframe src=https://www.youtube.com/embed/NCT7VU6QVLY?autoplay=1&mute=1 width='500' height='300' frameborder='0'></iframe><br>Full-Game: <b>Steel Warriors</b> <a target='_blank' href=https://drive.google.com/uc?id=16hXJNPKyTcNZZYhe7dZ6agLkFXNgw3Pm><img src=https://i.imgur.com/pJFCm25.png title='Steel Warriors'></a>" ;}
+		if (rng==1) { document.getElementById('videoshowcase').innerHTML="<iframe src=https://www.youtube.com/embed/NCT7VU6QVLY?autoplay=0&mute=1 width='500' height='300' frameborder='0'></iframe><br>Full-Game: <b>Steel Warriors</b> <a target='_blank' href=https://drive.google.com/uc?id=16hXJNPKyTcNZZYhe7dZ6agLkFXNgw3Pm><img src=https://i.imgur.com/pJFCm25.png title='Steel Warriors'></a>" ;}
 }
 document.getElementById('banner').innerHTML="<a target='_blank' href=https://"+bannerHtml+"><img src=https://"+bannerImg+"></a>";
 break;
