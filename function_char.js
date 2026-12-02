@@ -112,7 +112,7 @@ case 41:
 mydiv='Full-of-Spiders',imgur='hXxFrKx',imgur9='3SH8IzW.png',game='Splatterhouse',ctype='Bonus',lastupdate='28/10/16',gdrv='19f8oZl-KzlWeYGTo27vvteu9GPK_dVFi'
 rng=(Math.floor(Math.random()*2));
 	ytVid='bCUQZNA_jdA?si=Al2Syaw7MlSGG0Lv&start=286&end=336'; //@DeceasedCrab
-	ytPreview='2QISU6k8cMs'; //@mabskmk
+	ytPreview='nYrT-qHYdTM'; //@mabskmk
 break;
 case 40:
 mydiv='Tic-Tac-Toe',imgur='PgyIqB1',imgur9='8lWt8j9.png',game='Oldschool',ctype='Bonus',lastupdate='24/07/16',gdrv='1JiWBKuN9LdOB_zZYlsK_SfHUx5gZUDvZ';
@@ -426,7 +426,7 @@ if ( (zpoints==0) || (playerOne[0] >= zpoints) || isHalloween ) {
 	}
 } else {
 	rng=(Math.floor(Math.random()*2));
-		if (rng==0) { document.getElementById('videoshowcase').innerHTML="<iframe src=https://www.youtube.com/embed/3glPmy2zyBk?si=pXZI2xQ4Ltr8MLE_&start=244&end=294&autoplay=1&mute=1 width='500' height='300' frameborder='0'></iframe><br>Full-Game: <b>Steel Warriors</b> <a target='_blank' href=https://drive.google.com/uc?id=16hXJNPKyTcNZZYhe7dZ6agLkFXNgw3Pm><img src=https://i.imgur.com/pJFCm25.png title='Steel Warriors'></a>" ;}
+		if (rng==0) { document.getElementById('videoshowcase').innerHTML="<iframe src=https://www.youtube.com/embed/3glPmy2zyBk?si=pXZI2xQ4Ltr8MLE_&start=244&end=294&autoplay=0&mute=1 width='500' height='300' frameborder='0'></iframe><br>Full-Game: <b>Steel Warriors</b> <a target='_blank' href=https://drive.google.com/uc?id=16hXJNPKyTcNZZYhe7dZ6agLkFXNgw3Pm><img src=https://i.imgur.com/pJFCm25.png title='Steel Warriors'></a>" ;}
 		if (rng==1) { document.getElementById('videoshowcase').innerHTML="<iframe src=https://www.youtube.com/embed/NCT7VU6QVLY?autoplay=0&mute=1 width='500' height='300' frameborder='0'></iframe><br>Full-Game: <b>Steel Warriors</b> <a target='_blank' href=https://drive.google.com/uc?id=16hXJNPKyTcNZZYhe7dZ6agLkFXNgw3Pm><img src=https://i.imgur.com/pJFCm25.png title='Steel Warriors'></a>" ;}
 }
 document.getElementById('banner').innerHTML="<a target='_blank' href=https://"+bannerHtml+"><img src=https://"+bannerImg+"></a>";
