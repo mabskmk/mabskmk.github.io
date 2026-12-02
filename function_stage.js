@@ -854,7 +854,7 @@ switch (code) {
 // Button creation
 case 1:
 if ( (zpoints==0) || (playerOne[0] >= zpoints) || isHalloween ) {
-	document.getElementById(numero).innerHTML="<img src=https://i.imgur.com/"+imgur+" onClick='stageData("+numero+",2)' title="+mydiv+" class='button' width='250'>" //250 125
+	document.getElementById(numero).innerHTML="<img loading='lazy' src=https://i.imgur.com/"+imgur+" onClick='stageData("+numero+",2)' title="+mydiv+" class='button' width='250'>" //250 125
 }
 break;
 
