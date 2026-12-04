@@ -951,8 +951,10 @@ btnfullg.disabled=false;
 btnyotu.disabled=false;
 for (let x=numStages;x>0;x--) {stageData((x),1)}
 
-stageData(indexShow,2); //temp
+stageData(indexShow,2);
 
+//test
+document.getElementById('short').innerHTML="<iframe width='150' height='267' src='https://www.youtube.com/embed/tcT07NF8oaU' title='YouTube Short' frameborder='0' allowfullscreen></iframe>";
 }
 
 ///////////////////////////////////////////////////
