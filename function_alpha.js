@@ -44,6 +44,7 @@ clearTimeout(intervalTime); //clear the setTimeout
 showcaseCharacter(); //showcaseCharacter -> showcaseStage -> showcaseMisc
 break;
 }
+document.getElementById('short').innerHTML="";
 }
 
 //MENU-BUTTON
