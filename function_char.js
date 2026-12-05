@@ -496,7 +496,7 @@ for (let x=numChars;x>0;x--) {charData((x),1)}
 charData(indexShow,2);
 
 //test
-document.getElementById('short').innerHTML="<iframe width='150' height='267' src='https://www.youtube.com/embed/7uIwwNll8S8&autoplay=1&mute=1' title='YouTube Short' frameborder='0' allowfullscreen></iframe>";
+document.getElementById('short').innerHTML="<iframe width='150' height='267' src='https://www.youtube.com/embed/7uIwwNll8S8&autoplay=1&mute=1' title='YouTube Short' frameborder='0' allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture' allowfullscreen></iframe>";
 }
 
 ///////////////////////////////////////////////////
