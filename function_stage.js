@@ -63,6 +63,7 @@ rng=(Math.floor(Math.random()*2));
 break;
 case 149:
 mydiv='Childam',imgur='vwyHC1p.png',gdrv='1Coma7X1m3yUBEn0RVq27Vzk7Ab0Fs28J',stgCat=2,lastupdate='24/12/2024'
+	ytPreview='Gc_oAMIIBO8'; //@mabskmk
 break;
 case 148:
 mydiv='Soft_&_Cuddly',imgur='Q5vppKs.png',gdrv='1-wtDeg3G-pKsa3jX8nriaRjqHixSDOfA',stgCat=9,lastupdate='30/10/2024',zpoints=10000
