@@ -165,6 +165,7 @@ rng=(Math.floor(Math.random()*6));
 	if (rng==3) {ytVid='mpRC5pIonUQ?si=Y7VKunvdb7lh5yXD&start=493&end=543';} //@gregcarmell8222
 	if (rng==4) {ytVid='Aonr405YzyA';} //@SDK123_MUGEN
 	if (rng==5) {ytVid='weIbgqShSHg?si=zGCIRSbDc-hE6RFP&start=82&end=132';} //@NICK54222
+	ytPreview='JVXAEO3Vb_g';
 break;
 case 124:
 mydiv='Mighty_City',imgur='OnrOsvd.gif',gdrv='1jrgVkcxso0oOCv5Zfhs7U71aM9N2IrLB',stgCat=9,lastupdate='20/04/2024'
@@ -310,7 +311,7 @@ mydiv='R-type_Junk',imgur='LMLAnUi.png',gdrv='1vrGpdGB43ZvJHbJpZMzPnz0JlzMR_Cv7'
 rng=(Math.floor(Math.random()*2));
 	if (rng==0) {ytVid='rHJ-mCxAUr4?si=bZszKFIZ04LhCihL&start=29&end=79';} //@jewelmen10mugen87
 	if (rng==1) {ytVid='xvcRmTGqB2E?si=SGHqDum_WoyRI9Hj&start=12&end=62';} //@jewelmen10mugen87
-	ytPreview='MWyAeolLH94'; //@mabskmk
+	ytPreview='kMdAeJzfPKM'; //@mabskmk
 break;
 case 89:
 mydiv='Tyrone',imgur='qMVo2hp.png',gdrv='1OlD0wc2dK0fXsFA6o8kolBRguwTrzVI6',stgCat=8,lastupdate='16/07/2014'
