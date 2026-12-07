@@ -1,5 +1,5 @@
 const numExtras=2;
-const numLinks=66;
+const numLinks=80;
 var checkMisc = new Array((numExtras)+1);
 var checkLinks = new Array((numLinks)+1);
 var randomValue=0;
@@ -611,7 +611,58 @@ case 65:
 linkTitle='lurid-land',linkHref='classicreload.com/lurid-land.html',linkImage='classicreload.com';
 break;
 case 66:
-linkTitle='ohmsby-mugen',linkHref='sites.google.com/view/ohmsby-mugen',linkImgur='nMgFh1V.png';
+linkTitle='gplay',linkImagee='www.gstatic.com/android/market_images/web/favicon_v3.ico';
+randomValue=(Math.floor(Math.random()*8));
+	if (randomValue==0) {linkHref='play.google.com/store/apps/details?id=com.wizards.mtga';}
+	if (randomValue==1) {linkHref='play.google.com/store/apps/details?id=com.blogspot.byterevapps.lollipopscreenrecorder';}
+	if (randomValue==2) {linkHref='play.google.com/store/apps/details?id=com.YoStarEN.Arknights';}
+	if (randomValue==3) {linkHref='play.google.com/store/apps/details?id=com.shazam.android';}
+	if (randomValue==4) {linkHref='play.google.com/store/apps/details?id=jp.pokemon.pokemonchampions';}
+	if (randomValue==5) {linkHref='play.google.com/store/apps/details?id=tv.twitch.android.app';}
+	if (randomValue==6) {linkHref='play.google.com/store/apps/details?id=com.vladlee.easyblacklist';}
+	if (randomValue==7) {linkHref='play.google.com/store/apps/details?id=com.rhmsoft.pulsar';}
+break;
+case 67:
+linkTitle='nicovideo',linkHref='www.nicovideo.jp/user/51046619/video',linkImagee='resource.video.nimg.jp/web/images/favicon_uni/favicon.ico?re';
+break;
+case 68:
+linkTitle='puppylinux',linkHref='puppylinux-woof-ce.github.io/',linkImagee='puppylinux-woof-ce.github.io/c/puppylogo96.png';
+break;
+case 69:
+linkTitle='kamtape',linkHref='www.kamtape.com/',linkImagee='www.kamtape.com/favicon.ico';
+break;
+case 70:
+linkTitle='ncs',linkHref='ncs.io/',linkImagee='ncs.io/_next/static/immutable/media/ncs-musickit.064a3rxygjfam.png';
+break;
+case 71:
+linkTitle='emurussia',linkHref='emu-russia.net/en/',linkImagee='emu-russia.net/images/flag-ru.png';
+break;
+case 72:
+linkTitle='virustotal',linkHref='www.virustotal.com/gui/home/upload',linkImagee='www.virustotal.com/gui/images/favicon.svg';
+break;
+case 73:
+linkTitle='duckduckgo',linkHref='duckduckgo.com/?ia=images&iax=images&q=mabskmk',linkImagee='duckduckgo.com/favicon.ico';
+break;
+case 74:
+linkTitle='comparisontables',linkHref='comparisontabl.es/cloud-storage/',linkImagee='comparisontabl.es/favicon.ico';
+break;
+case 75:
+linkTitle='freemediaheckyeah',linkHref='fmhy.net/',linkImagee='fmhy.net/fmhy.ico';
+break;
+case 76:
+linkTitle='plex',linkHref='app.plex.tv/desktop',linkImagee='app.plex.tv/desktop/favicon.ico';
+break;
+case 77:
+linkTitle='webarchive',linkHref='archive.org/details/space-999-8',linkImagee='archive.org/favicon.ico';
+break;
+case 78:
+linkTitle='treesize',linkHref='www.jam-software.com/treesize',linkImagee='www.jam-software.com/sites/default/files/2017-10/TreeSize.png';
+break;
+case 79:
+linkTitle='libresprite',linkHref='libresprite.github.io',linkImagee='libresprite.github.io/assets/ase.ico';
+break;
+case 80:
+linkTitle='pdm',linkHref='web.archive.org/web/20150305123928/http://forum.paodemugen.com.br/index.php?showuser=4287',linkImagee='web.archive.org/web/20150122213210im_/http://forum.paodemugen.com.br/favicon.ico';
 break;
 }
 
