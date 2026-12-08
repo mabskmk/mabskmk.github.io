@@ -830,7 +830,7 @@ mydiv=''
 
 // Missing automatization bip.. bip.. bip..
 if (bannerHtml==''){
-rng=(Math.floor(Math.random()*15));
+rng=(Math.floor(Math.random()*16));
 	if (rng==0) {bannerHtml='wani-shima.sakura.ne.jp/MUGEN.html';bannerImg='wani-shima.sakura.ne.jp/kyouryuubana.jpg';}
 	if (rng==1) {bannerHtml='kaendd.free.fr';bannerImg='i.imgur.com/8OmGYOX.png';}
 	if (rng==2) {bannerHtml='ankokunaitou.blog.fc2.com';bannerImg='i.imgur.com/EIXSnzc.png';}
@@ -846,6 +846,7 @@ rng=(Math.floor(Math.random()*15));
 	if (rng==12) {bannerHtml='sites.google.com/view/ohmsby-mugen/';bannerImg='i.imgur.com/hYMIIuZ.png';}
 	if (rng==13) {bannerHtml='sites.google.com/view/gemeos-dos-jogos/mugen';bannerImg='i.imgur.com/SoebPHW.png';}
 	if (rng==14) {bannerHtml='twitter.com/Zanmyo';bannerImg='i.imgur.com/qV3Q36A.gif';}
+	if (rng==15) {bannerHtml='ddrcreations.com/index.html';bannerImg='i.imgur.com/4ICQR76.gif';}
 }
 if (ytVid.length > 15) {sufix='&autoplay=0&mute=1';}
 if (ytVid == '' && ytPreview != '') {ytVid=ytPreview;}
