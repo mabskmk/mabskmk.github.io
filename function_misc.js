@@ -1,5 +1,5 @@
 const numExtras=2;
-const numLinks=80;
+const numLinks=79;
 var checkMisc = new Array((numExtras)+1);
 var checkLinks = new Array((numLinks)+1);
 var randomValue=0;
@@ -347,7 +347,7 @@ break;
 }
 
 if (bannerHtml==''){
-rng=(Math.floor(Math.random()*16));
+rng=(Math.floor(Math.random()*17));
 	if (rng==0) {bannerHtml='wani-shima.sakura.ne.jp/MUGEN.html';bannerImg='wani-shima.sakura.ne.jp/kyouryuubana.jpg';}
 	if (rng==1) {bannerHtml='kaendd.free.fr';bannerImg='i.imgur.com/8OmGYOX.png';}
 	if (rng==2) {bannerHtml='ankokunaitou.blog.fc2.com';bannerImg='i.imgur.com/EIXSnzc.png';}
@@ -364,6 +364,7 @@ rng=(Math.floor(Math.random()*16));
 	if (rng==13) {bannerHtml='sites.google.com/view/gemeos-dos-jogos/mugen';bannerImg='i.imgur.com/SoebPHW.png';}
 	if (rng==14) {bannerHtml='twitter.com/Zanmyo';bannerImg='i.imgur.com/qV3Q36A.gif';}
 	if (rng==15) {bannerHtml='imgur.com/vugh2if';bannerImg='i.imgur.com/vugh2if.png';}
+	if (rng==16) {bannerHtml='ddrcreations.com/index.html';bannerImg='i.imgur.com/4ICQR76.gif';}
 }
 
 if ( youtube!=='' ) { prefix='youtube',sufix=youtube+"&autoplay=0&mute=1";}
@@ -428,7 +429,7 @@ case 7:
 linkTitle='remakes online',linkHref='www.remakesonline.com',linkImage='www.remakesonline.com';
 break;
 case 8:
-linkTitle='ddrcreations',linkHref='ddrcreations.com/index.html',linkImgur='VBLHxeZ.jpg';
+linkTitle='pdm',linkHref='web.archive.org/web/20150305123928/http://forum.paodemugen.com.br/index.php?showuser=4287',linkImagee='web.archive.org/web/20150122213210im_/http://forum.paodemugen.com.br/favicon.ico';
 break;
 case 9:
 linkTitle='wheelies',linkHref='www.wheelies.net',linkImgur='jup2WPq.png';
@@ -660,9 +661,6 @@ linkTitle='treesize',linkHref='www.jam-software.com/treesize',linkImagee='www.ja
 break;
 case 79:
 linkTitle='libresprite',linkHref='libresprite.github.io',linkImagee='libresprite.github.io/assets/ase.ico';
-break;
-case 80:
-linkTitle='pdm',linkHref='web.archive.org/web/20150305123928/http://forum.paodemugen.com.br/index.php?showuser=4287',linkImagee='web.archive.org/web/20150122213210im_/http://forum.paodemugen.com.br/favicon.ico';
 break;
 }
 
