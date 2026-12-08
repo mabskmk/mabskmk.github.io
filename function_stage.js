@@ -655,7 +655,7 @@ mydiv='Moai_ruin',imgur='aen5RVb.gif',gdrv='1HCbYOLepWExO6LUFPiMweydWVgAjYCvu',s
 break;
 case 25:
 mydiv='Oil_Ocean',imgur='pcjB4Sm.png',gdrv='1GhrgKRAOwpfRqemYLWq5m24qpG2uDXV9',stgCat=3,lastupdate='22/04/2024'
-rng=(Math.floor(Math.random()*8));
+rng=(Math.floor(Math.random()*7));
 	if (rng==0) {ytVid='MQrD4DVeXpI';} //@NICK54222
 	if (rng==1) {ytVid='CWPJgpGHC70';} //@Seenik09
 	if (rng==2) {ytVid='XqQ99zZN_E4';} //@PerryMason123
@@ -663,7 +663,7 @@ rng=(Math.floor(Math.random()*8));
 	if (rng==4) {ytVid='QkpSEDxsTDY';} //@YeetofYeets
 	if (rng==5) {ytVid='qgN0mfCPJhM?si=0fG4W1Eqkw9HgbFc&start=11&end=61';} //@MarioFan06-gh9gl
 	if (rng==6) {ytVid='VpTH3hsEmUc';} //@RoySquadRocks
-	if (rng==7) {ytVid='lGBi7D_kFoQ';} //@spookykujo6538
+//	if (rng==7) {ytVid='lGBi7D_kFoQ';} //@spookykujo6538
 break;
 case 24:
 mydiv='Wild_Side',imgur='LdboBiv.png',gdrv='1koEXqyq-nh8_LSxCyvuEHyTPWoXww-ns',stgCat=2,lastupdate='20/04/2024'
