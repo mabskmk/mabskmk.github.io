@@ -98,9 +98,7 @@ mydiv='Boobs',imgur='yD1AWaE',imgur9='I6DUeVu.png',game='Amazon Brawl',ctype='Bo
 break;
 case 44:
 mydiv='Mermaid',imgur='YAMiPUI',imgur9='g4cEy24.png',game='Gaiares',ctype='Bonus',lastupdate='24/01/24',gdrv='1O5lFMuFeLyPYXAwB5SaumvtlXZzXLrRK'
-rng=(Math.floor(Math.random()*2));
-	if (rng==0) {ytVid='eGHHIqf90ac';} //@XanderCoffin
-	if (rng==1) {ytVid='6DuHP9Xz91Y?si=gA8MFHzossg5PbSU&start=1080&end1130';} //@worldoflongplays
+	ytVid='eGHHIqf90ac'; //@XanderCoffin
 break;
 case 43:
 mydiv='Dress',imgur='yYVBanS',imgur9='eZnMTuE.png',game='Queen Axe',ctype='Bonus',lastupdate='13/01/18',gdrv='1gYpG62kgEQYyLI0rLRhiNX_fJe-Egvrm'
