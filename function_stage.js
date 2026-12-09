@@ -813,7 +813,6 @@ rng=(Math.floor(Math.random()*6));
 break;
 case 3:
 mydiv='Force_Mine',imgur='QVjmOo1.png',gdrv='1YhNUX_0osdyDKucya4xLUMGDrKt5MVO0',stgCat=4,lastupdate='20/04/2024',bannerHtml='www.treasure-inc.co.jp',bannerImg='i.imgur.com/cQUJEzO.png'
-	ytVid='iuvGv3Dfip4?si=RsMRw18e_H0i81MW&start=565&end=615'; //@AL82RetrogamingLongplays
 break;
 case 2:
 mydiv='Blacks_Base',imgur='AmpFGDr.gif',gdrv='1YhNUX_0osdyDKucya4xLUMGDrKt5MVO0',stgCat=4,lastupdate='20/04/2024',bannerHtml='www.treasure-inc.co.jp',bannerImg='i.imgur.com/cQUJEzO.png'
