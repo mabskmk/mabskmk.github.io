@@ -9,7 +9,7 @@ var checkChar = new Array((numChars)+1);
 var char20 = last20Index(1);
 
 ///////////////////////////////////////////////////
-// Character database
+// Character database 
 ///////////////////////////////////////////////////
 
 function charData(numero,code) {
