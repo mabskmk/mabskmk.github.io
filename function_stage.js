@@ -165,7 +165,7 @@ rng=(Math.floor(Math.random()*6));
 	if (rng==3) {ytVid='mpRC5pIonUQ?si=Y7VKunvdb7lh5yXD&start=493&end=543';} //@gregcarmell8222
 	if (rng==4) {ytVid='Aonr405YzyA';} //@SDK123_MUGEN
 	if (rng==5) {ytVid='weIbgqShSHg?si=zGCIRSbDc-hE6RFP&start=82&end=132';} //@NICK54222
-	ytPreview='JVXAEO3Vb_g';
+	ytPreview=''; //JVXAEO3Vb_g
 break;
 case 124:
 mydiv='Mighty_City',imgur='OnrOsvd.gif',gdrv='1jrgVkcxso0oOCv5Zfhs7U71aM9N2IrLB',stgCat=9,lastupdate='20/04/2024'
