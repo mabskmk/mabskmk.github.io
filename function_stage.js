@@ -171,7 +171,7 @@ case 124:
 mydiv='Mighty_City',imgur='OnrOsvd.gif',gdrv='1jrgVkcxso0oOCv5Zfhs7U71aM9N2IrLB',stgCat=9,lastupdate='20/04/2024'
 break;
 case 123:
-mydiv='Moon',imgur='8J4MFUc.png',gdrv='1F-ylCuSYN7o8IDBRZR_VrbptpsmN1CxE',stgCat=9,lastupdate='18/01/2024'
+mydiv='Moon',imgur='8J4MFUc.png',gdrv='13uVAHhB9vJirNO8zE1j9NMW9cD5mpo74',stgCat=9,lastupdate='18/01/2024'
 	ytVid='7tJ258dgXsM?si=rDQ5PSL_F0lYxCwa&start=93&end=143'; //@AL82RetrogamingLongplays
 break;
 case 122:
@@ -249,7 +249,7 @@ mydiv='Draglade',imgur='V4OdAro.gif',gdrv='1nZhAFkIDKwLuuQqvokYSTLGWOxEm1NhH',st
 	ytVid='zaNCIMZTqnw'; //@vladellf
 break;
 case 104:
-mydiv='Dead_Valley',imgur='Te6w5AS.png',gdrv='1HPuR69GGT9DrhX8yWmgUNaaecSm0tbQA',stgCat=9,lastupdate='23/04/2024'
+mydiv='Dead_Valley',imgur='Te6w5AS.png',gdrv='1AxOD3rPqb5Y5HoGmfgOaBSidZtptBtrF',stgCat=9,lastupdate='23/04/2024'
 break;
 case 103:
 mydiv='Fortress-of-Doom',imgur='xRRYFhO.gif',gdrv='1r2GzPRtojN1KiEQ4MddTR_0KdeEv6jwr',stgCat=8,lastupdate='24/07/2024'
@@ -307,7 +307,7 @@ case 91:
 mydiv='The_Fire_Prominence',imgur='itQi8iD.png',gdrv='1wb-01h0Ooaj4vdbE7d-UiEb29J0QyH-M',stgCat=1,lastupdate='11/06/2020'
 break;
 case 90:
-mydiv='R-type_Junk',imgur='LMLAnUi.png',gdrv='1vrGpdGB43ZvJHbJpZMzPnz0JlzMR_Cv7',stgCat=1,lastupdate='11/06/2020'
+mydiv='R-type_Junk',imgur='LMLAnUi.png',gdrv='16EhO6H7jyHiLZ-XgaYSxtjYIK12ZA-sE',stgCat=1,lastupdate='11/06/2020'
 rng=(Math.floor(Math.random()*2));
 	if (rng==0) {ytVid='rHJ-mCxAUr4?si=bZszKFIZ04LhCihL&start=29&end=79';} //@jewelmen10mugen87
 	if (rng==1) {ytVid='xvcRmTGqB2E?si=SGHqDum_WoyRI9Hj&start=12&end=62';} //@jewelmen10mugen87
@@ -783,7 +783,7 @@ rng=(Math.floor(Math.random()*6));
 	if (rng==5) {ytVid='Efcb1dG0BeQ?si=eDwtFDhtqAmFcpa6&start=1166&end1216';} //@hloader_mugen
 break;
 case 8:
-mydiv='Titans_forest',imgur='goFjeiV.png',gdrv='1MRECApSGzHfDQzdnfQTrymNrRqx6Cw8x',stgCat=2,lastupdate='11/06/2020'
+mydiv='Titans_forest',imgur='goFjeiV.png',gdrv='1-Q5fsoCZH6A1fGGvtGyML--6RCCRrHEk',stgCat=2,lastupdate='11/06/2020'
 break;
 case 7:
 mydiv='Abadox',imgur='Ov5zTi6.png',gdrv='1bmRBeV4_jMrJ7EOG6gK5JUuBauTSyA1n',stgCat=7,lastupdate='16/10/2023'
