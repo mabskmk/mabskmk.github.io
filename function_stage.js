@@ -233,7 +233,7 @@ rng=(Math.floor(Math.random()*3));
 	if (rng==2) {ytVid='zVLxqArgHYI';} //@MarioFan06-gh9gl
 break;
 case 109:
-mydiv='Jiii',imgur='t9ZGdu5.png',gdrv='1qQhbzMzLsLM8KEjb_Vw2yTnIOac-YJR_',stgCat=10,lastupdate='05/10/2016'
+mydiv='Jiii',imgur='t9ZGdu5.png',gdrv='1_BBoucEyhOjsv43tsp0O50H1QU1yVTfA',stgCat=10,lastupdate='05/10/2016'
 break;
 case 108:
 mydiv='Gourmet_Foot',imgur='53GMLf1.png',gdrv='1UuakIrQFtW1CO9dpSEOEgclugBfcI3TM',stgCat=8,lastupdate='20/04/2024'
@@ -282,7 +282,7 @@ case 97:
 mydiv='FFSTAGE',imgur='STyoeBm.png',gdrv='1mG8IPSYojKo6BeRbCM_RMCOpuI1gDusA',stgCat=9,lastupdate='20/04/2024'
 break;
 case 96:
-mydiv='Weve-got-Shadowmans',imgur='Qqql4Ve.png',gdrv='15_kwqkbcgY4Du6s3b-9yZuaX36nTIwit',stgCat=2,lastupdate='18/10/2016'
+mydiv='Weve-got-Shadowmans',imgur='Qqql4Ve.png',gdrv='1LwYthdMfsgyRXYeEeFLPUp-OmkEE3rSn',stgCat=2,lastupdate='18/10/2016'
 break;
 case 95:
 mydiv='Aquatic_Ruins',imgur='cBIt8OT.png',gdrv='1GhrgKRAOwpfRqemYLWq5m24qpG2uDXV9',stgCat=3,lastupdate='22/04/2024'
@@ -298,10 +298,10 @@ case 94:
 mydiv='Probertson+',imgur='gETlJMg.gif',gdrv='1w9FXy4aAw_r0Wd_7g3F4I7tUrSOJZgEI',stgCat=10,lastupdate='20/04/2024'
 break;
 case 93:
-mydiv='Musya',imgur='dE9LGSX.png',gdrv='1AbgKz82V6NXdXISciUtY_8go80XTy-_s',stgCat=8,lastupdate='12/11/2015'
+mydiv='Musya',imgur='dE9LGSX.png',gdrv='19kpWOOb-UQCAITaSyrPL-HT-cg6W6r61',stgCat=8,lastupdate='12/11/2015'
 break;
 case 92:
-mydiv='Equinox',imgur='poyLmJ7.gif',gdrv='1M1WLF79J0c2J-g8sFOeNYpLXu6N57iUy',stgCat=10,lastupdate='16/10/2023'
+mydiv='Equinox',imgur='poyLmJ7.gif',gdrv='1PQnbYUTHMXlFu75p0a8LBebQkWDvi5SK',stgCat=10,lastupdate='16/10/2023'
 break;
 case 91:
 mydiv='The_Fire_Prominence',imgur='itQi8iD.png',gdrv='1wb-01h0Ooaj4vdbE7d-UiEb29J0QyH-M',stgCat=1,lastupdate='11/06/2020'
@@ -314,17 +314,17 @@ rng=(Math.floor(Math.random()*2));
 	ytPreview='kMdAeJzfPKM'; //@mabskmk
 break;
 case 89:
-mydiv='Tyrone',imgur='qMVo2hp.png',gdrv='1OlD0wc2dK0fXsFA6o8kolBRguwTrzVI6',stgCat=8,lastupdate='16/07/2014'
+mydiv='Tyrone',imgur='qMVo2hp.png',gdrv='1V2o3R9oYkaouL9m3tOQ7O8e4ly8aUYSh',stgCat=8,lastupdate='16/07/2014'
 	ytPreview='0A_3NLUrAt4'; //@mabskmk
 break;
 case 88:
-mydiv='Stage_hentai2',imgur='AYGqEmn.png',gdrv='18FhvNthzjJfmz4FkfcWRe0Xxe9VhOFRL',stgCat=11,lastupdate='20/05/2015',zpoints=10000
+mydiv='Stage_hentai2',imgur='AYGqEmn.png',gdrv='1P_jL6w3zJgJ2H3p4EAL5mW6vmlEmE3IO',stgCat=11,lastupdate='20/05/2015',zpoints=10000
 break;
 case 87:
-mydiv='Stage_hentai1',imgur='HqsZCtH.png',gdrv='1ad6huW7vqhAdZg677FmxgEmSOZ1eab9H',stgCat=11,lastupdate='20/05/2015',zpoints=10000
+mydiv='Stage_hentai1',imgur='HqsZCtH.png',gdrv='1mu_Zw4h9FHBCPy2Cp07CmGbsvOunF4Au',stgCat=11,lastupdate='20/05/2015',zpoints=10000
 break;
 case 86:
-mydiv='mm7_Graveyard',imgur='fZpRFsG.png',gdrv='1crKBwVmyfnbYB2mphTnw4WZswYAwE1nq',stgCat=8,lastupdate='19/05/2015'
+mydiv='mm7_Graveyard',imgur='fZpRFsG.png',gdrv='1g5ViSnW5MW35EdrCZYHLpuZAFACQ4XgJ',stgCat=8,lastupdate='19/05/2015'
 	ytVid='uOaz4uctX0k?si=7ZONmZ0BuQndJC9F&start=16&end=66'; //@jewelmen10mugen87
 break;
 case 85:
@@ -334,7 +334,7 @@ rng=(Math.floor(Math.random()*2));
 	if (rng==1) {ytVid='0UrlUrO1YbE';} //@Scelua
 break;
 case 84:
-mydiv='GoingThroughHell',imgur='rgY553Q.png',gdrv='1B-9djPWc599QfAckvePBlZc7-juAG5FH',stgCat=8,lastupdate='25/05/2015'
+mydiv='GoingThroughHell',imgur='rgY553Q.png',gdrv='11_39K8QR2C655oSU8AsJSuITcOc2pAhR',stgCat=8,lastupdate='25/05/2015'
 rng=(Math.floor(Math.random()*2));
 	if (rng==0) {ytVid='HXUIcn2qAUs?si=d6b-YwRHGwzEZVUk&start=150&end=200';} //@trackiesthead1563
 	if (rng==1) {ytVid='SyVDoPlO97c?si=DAR7DjC7g-3x7VC7&start=8&end=58';} //@trackiesthead1563
@@ -368,16 +368,16 @@ mydiv='NightmareInTheDark',imgur='8cmYQlH.gif',gdrv='1uGf6QH7d85pPgOaj1gqVsrS6Nn
 	ytVid='K-2uFeWSCug?si=IbPYx5e2yqOjr39C&start=5&end=55'; //@trackiesthead1563
 break;
 case 76:
-mydiv='Flappy_Bird_stg',imgur='BRTNcNB.gif',gdrv='1WcSCX0Zzps3fHTGSZBCffnx2uZAaLNBg',stgCat=9,lastupdate='19/05/2015'
+mydiv='Flappy_Bird_stg',imgur='BRTNcNB.gif',gdrv='15OKg0amAJjveCsRicTt5psKqvk_MNr3t',stgCat=9,lastupdate='19/05/2015'
 rng=(Math.floor(Math.random()*2));
 	if (rng==0) {ytVid='_iHnIvB3ydU';} //@DavidBurgessMechanicalMusic
 	if (rng==1) {ytVid='9mi7zuM6OYQ';} //@YamiLegends
 break;
 case 75:
-mydiv='Shaq_Fu_Lab',imgur='qAKWhQu.gif',gdrv='14T2PRb9Wfbd8bDOzoz5i2mds6IjgY9Nn',stgCat=8,lastupdate='20/05/2015'
+mydiv='Shaq_Fu_Lab',imgur='qAKWhQu.gif',gdrv='18tP5CPznHn4q7nNr7--Gvgqdv1VotM2W',stgCat=8,lastupdate='20/05/2015'
 break;
 case 74:
-mydiv='Pokemon_3D',imgur='QUbwkVz.gif',gdrv='1D8MGAPvC13AzWN0rboXhyPeywRmWaHte',stgCat=9,lastupdate='20/05/2015'
+mydiv='Pokemon_3D',imgur='QUbwkVz.gif',gdrv='1rfMUf_yK_7ucGY_YR3VB-uz3s0W-wlFf',stgCat=9,lastupdate='20/05/2015'
 	ytVid='1m9Kla9Pt7A'; //@AlexNico
 break;
 case 73:
@@ -389,7 +389,7 @@ mydiv='Cilia_Monster',imgur='hzdVhqX.png',gdrv='1bmRBeV4_jMrJ7EOG6gK5JUuBauTSyA1
 	ytPreview='6ghhribCWUA'; //@mabskmk
 break;
 case 71:
-mydiv='Tower_of_MORGUL',imgur='36jrd6T.png',gdrv='1-NKnO4xFHRgjm3PZRhHC-K5EF6ukcb9Q',stgCat=9,lastupdate='27/05/2015'
+mydiv='Tower_of_MORGUL',imgur='36jrd6T.png',gdrv='1tehJBGkBLXZy4q07ImWH1pRzlvTv7ybQ',stgCat=9,lastupdate='27/05/2015'
 	ytVid='6i36v6v6hL4?si=Qun_jPHfpnnaNZ6D&start=12&end=62'; //@trackiesthead1563
 break;
 case 70:
@@ -400,10 +400,10 @@ rng=(Math.floor(Math.random()*3));
 	if (rng==2) {ytVid='lKfEm5mg8Rg';} //@NICK54222
 break;
 case 69:
-mydiv='Stage_Humio',imgur='vQfR8CP.png',gdrv='1Z-D3blpn4dVEivSYxgH1TvPGC6_grEWg',stgCat=11,lastupdate='20/05/2015'
+mydiv='Stage_Humio',imgur='vQfR8CP.png',gdrv='1zj7cz8GmdYGNR43RBqizQX8nqIv7_G04',stgCat=11,lastupdate='20/05/2015'
 break;
 case 68:
-mydiv='Phantasy_Starship',imgur='dQdjmEa.png',gdrv='1eBsUwt7Q31-EgBK7tE4eU4rQJE6NjH6z',stgCat=10,lastupdate='01/06/2015'
+mydiv='Phantasy_Starship',imgur='dQdjmEa.png',gdrv='1khqwE3n5FiW5cKiRdA7AuyRxloFBJHZ0',stgCat=10,lastupdate='01/06/2015'
 rng=(Math.floor(Math.random()*2));
 	if (rng==0) {ytVid='26iFWRkQmog?si=JpvKyxmc5DAJvEPu&start=130&end=180'}; //@WitchVelvet
 	if (rng==1) {ytVid='tZEzKRr_7aw';} //@MaycolGamer026
@@ -437,12 +437,12 @@ mydiv='Z-Leo',imgur='MbtkMgt.png',gdrv='1OkIpLS0e62aq2uG3QWvMBRhhyIOERn4L',stgCa
 	ytPreview='9CkJPL9vhLM'; //@mabskmk
 break;
 case 63:
-mydiv='Ruins_of_Metro',imgur='IGsMDvn.png',gdrv='15Y7stedmBIO0x5nDSBnb8FeT2R9EVNXF',stgCat=1,lastupdate='27/06/2015'
+mydiv='Ruins_of_Metro',imgur='IGsMDvn.png',gdrv='1p90cOX-GTbb0bsewZ0WIRhLB16hEZNey',stgCat=1,lastupdate='27/06/2015'
 	ytVid='vIx5EdQ0s5s'; //@RoySquadRocks
 	ytPreview='jGUXNy5AJTo'; //@mabskmk
 break;
 case 62:
-mydiv='8_Street',imgur='WIfJ5MG.png',gdrv='1ISZE3Ao87Muw6Tzm-X354goNBesxcVJX',stgCat=1,lastupdate='25/05/2015'
+mydiv='8_Street',imgur='WIfJ5MG.png',gdrv='1Kpw-eo2yiiUgpQBuVl6c8vFBuJd6j3bL',stgCat=1,lastupdate='25/05/2015'
 rng=(Math.floor(Math.random()*2));
 	if (rng==0) {ytVid='0L8uQ8M2a_4';} //@RoySquadRocks
 	if (rng==1) {ytVid='0dTbEQ3mzQA';} //@RoySquadRocks
@@ -476,11 +476,11 @@ case 57:
 mydiv='Escape_in_a_Forest',imgur='DTzvZ6p.png',gdrv='1mHq1Yp7rNCpRMCNM6k-5xFWJuW5h23sB',stgCat=6,lastupdate='21/04/2024'
 break;
 case 56:
-mydiv='TerrorVision',imgur='avje3sN.png',gdrv='1nYIwOYfc3V0gf8pAeItuqAShZLzDsLEj',stgCat=10,lastupdate='20/05/2015'
+mydiv='TerrorVision',imgur='avje3sN.png',gdrv='1sIWhvL7e0oRuYwGKZVP5KvBvE0AdvAZA',stgCat=10,lastupdate='20/05/2015'
 	ytVid='T9nVVukKXbw?si=0Pk3ezTI00v8OIT-&start=12&end=62'; //@jewelmen10mugen87
 break;
 case 55:
-mydiv='Last_Dungeon',imgur='Segr9oc.gif',gdrv='14zbO8F_tlSZvlfKBRYFMcTRmuLCpDvMR',stgCat=6,lastupdate='19/05/2015'
+mydiv='Last_Dungeon',imgur='Segr9oc.gif',gdrv='13t_MfAMqV9e-zINQM4UPWK2Dmj5pqcZe',stgCat=6,lastupdate='19/05/2015'
 break;
 case 54:
 mydiv='Living_Forest',imgur='yj3qJ8W.gif',gdrv='10ISB1TYCzgLDa0nlJGtDhuAkgeET6nGy',stgCat=8,lastupdate='21/04/2024'
@@ -495,7 +495,7 @@ case 53:
 mydiv='Hell_Gate',imgur='qPSAYRK.gif',gdrv='1CHtHK7UycHiRX0w13V_16_7s4-eNchEg',stgCat=8,lastupdate='20/04/2024'
 break;
 case 52:
-mydiv='Mojo_Stronghold',imgur='8x7jLDj.png',gdrv='14Asrt2kJ0k4WHOKdtVGeqe9v2cds_m3m',stgCat=8,lastupdate='19/05/2015'
+mydiv='Mojo_Stronghold',imgur='8x7jLDj.png',gdrv='1Xtoe65APE002k9HZ-XD1mhUTQ5mUE6uy',stgCat=8,lastupdate='19/05/2015'
 	ytPreview='xM3oGnG9-RI'; //@mabskmk
 break;
 case 51:
@@ -511,14 +511,14 @@ rng=(Math.floor(Math.random()*4));
 break;
 
 case 49:
-mydiv='Metal_Gun',imgur='ZisA65d.gif',gdrv='1PrKFYlEcoYQD1OSgOScH_J-HNdFfKnnl',stgCat=9,lastupdate='28/05/2015'
+mydiv='Metal_Gun',imgur='ZisA65d.gif',gdrv='119Ui_ZAgfgCQhjHK8vWvsab--oLFV0Wb',stgCat=9,lastupdate='28/05/2015'
 break;
 case 48:
-mydiv='Stage_Draco',imgur='1jmQ14m.png',gdrv='1EUlp0lxtk9rVYnVcGXHuiZL4TpoEF6Hu',stgCat=11,lastupdate='28/05/2015'
+mydiv='Stage_Draco',imgur='1jmQ14m.png',gdrv='1OvvqXgfrxuGJ0gf6LQ6uBGKnuhWE_m6s',stgCat=11,lastupdate='28/05/2015'
 	ytVid='3rZznTwwVPU'; //@The14thDoc
 break;
 case 47:
-mydiv='Arena',imgur='2kXqJTC.png',gdrv='12hO-ATk2ljQrhaHB9BUrF5Vqx3C9xOHR',stgCat=9,lastupdate='04/05/2015'
+mydiv='Arena',imgur='2kXqJTC.png',gdrv='1jB9UoYR0CIMlsxoaiQvGIdsPaDOBwC1G',stgCat=9,lastupdate='04/05/2015'
 break;
 case 46:
 mydiv='Dr_Wily_stgs',imgur='PNYxIH7.gif',gdrv='1BajqmRlVucJYaruSyGeK_de5eYO7CsPu',stgCat=7,lastupdate='20/04/2024'
@@ -544,11 +544,11 @@ rng=(Math.floor(Math.random()*4));
 	if (rng==3) {ytVid='GCwmR2jBVTA';} //@Macaulyn_97
 break;
 case 43:
-mydiv='Subspace_Highway',imgur='ZU71Rq3.gif',gdrv='1pBjgxNoq6zNZm0A49TKo3snT12Eh8k_r',stgCat=9,lastupdate='20/05/2015'
+mydiv='Subspace_Highway',imgur='ZU71Rq3.gif',gdrv='10N83HaB6IolR-UGx4yAjihFB9vBpkj3R',stgCat=9,lastupdate='20/05/2015'
 	ytVid='fTvzQ4yrL_I'; //@charmanmugen
 break;
 case 42:
-mydiv='secretvillage',imgur='qfpb7XO.gif',gdrv='1x0w8xldkvUZWbuO4ixG2DlsoQaLGGTBi',stgCat=9,lastupdate='25/05/2015'
+mydiv='SecretVillage',imgur='qfpb7XO.gif',gdrv='1TxrrwZ_ApO1ra3fgyqPP9y4yR0ExnO_e',stgCat=9,lastupdate='25/05/2015'
 	ytVid='s1W71JmfCvE?si=IyCRH5mUd82kxld1&start=392&end=442'; //@trackiesthead1563
 break;
 case 41:
@@ -565,7 +565,7 @@ rng=(Math.floor(Math.random()*6));
 	if (rng==5) {ytVid='_cyCRsb5QSw';} //@AlexNico
 break;
 case 39:
-mydiv='Random_Insanity',imgur='oVbJf9D.png',gdrv='1g93dXyyJUAa5kZyPB_EVBrBUg-Atyq-M',stgCat=10,lastupdate='24/04/2015'
+mydiv='Random_Insanity',imgur='oVbJf9D.png',gdrv='17O2u8KIAANl2hgDi88e730CcQP_2FE9Y',stgCat=10,lastupdate='24/04/2015'
 	ytVid='c8o3yU5fG9o?si=jIrLJi7RSeehidhf&start=12&end=62'; //@jewelmen10mugen87
 break;
 case 38:
@@ -590,14 +590,14 @@ rng=(Math.floor(Math.random()*3));
 	if (rng==2) {ytVid='qx9koIR4Zzo';} //@jewelmen10mugen87
 break;
 case 35:
-mydiv='Stage_Scharlachrot',imgur='Q8ZaFoF.png',gdrv='16Xcp7eARuu5zNGq4YvNAUCko_yLr1KOB',stgCat=11,lastupdate='20/05/2015'
+mydiv='Stage_Scharlachrot',imgur='Q8ZaFoF.png',gdrv='1MWEfbMju7e3cvhMjiYnPfwQjOi1mhLnC',stgCat=11,lastupdate='20/05/2015'
 	ytVid='WzRTUFKlICw'; //@charmanmugen
 break;
 case 34:
-mydiv='Stage_Makoto',imgur='swX7scp.png',gdrv='11MffW0ZA_2AOUsepDLhEa-WkOV26ROJM',stgCat=11,lastupdate='20/05/2015'
+mydiv='Stage_Makoto',imgur='swX7scp.png',gdrv='13FWeAjrCxL6J8NGn2emQKTzq3HUXhOXs',stgCat=11,lastupdate='20/05/2015'
 break;
 case 33:
-mydiv='Stage_ChunLi',imgur='SQ4IEWA.png',gdrv='1oQKJTJvKI-ftvYHG1AL_fnHZzAZtttmU',stgCat=11,lastupdate='20/05/2015'
+mydiv='Stage_ChunLi',imgur='SQ4IEWA.png',gdrv='13sGmtIF-3RjKZeWEhx4gMSgjKEKTX7bf',stgCat=11,lastupdate='20/05/2015'
 rng=(Math.floor(Math.random()*2));
 	if (rng==0) {ytVid='ACxBVlIOxqQ';} //@Macaulyn_97
 	if (rng==1) {ytVid='NI5gFMNKXAc';} //@Macaulyn_97
@@ -650,7 +650,7 @@ case 27:
 mydiv='X_Granada',imgur='7VMUvKp.png',gdrv='19DwhFwCvUL9yOyNktgjMhFB1Vx4kuxIb',stgCat=2,lastupdate='20/04/2024'
 break;
 case 26:
-mydiv='Moai_ruin',imgur='aen5RVb.gif',gdrv='1HCbYOLepWExO6LUFPiMweydWVgAjYCvu',stgCat=9,lastupdate='19/05/2015'
+mydiv='Moai_ruin',imgur='aen5RVb.gif',gdrv='196m82wtQPA-XJZtONJhJgVb9J_E8s9Zc',stgCat=9,lastupdate='19/05/2015'
 	ytVid='BJ_-TDOj760'; //@YeetofYeets
 break;
 case 25:
@@ -693,13 +693,13 @@ rng=(Math.floor(Math.random()*16));
 	if (rng==15) {ytVid='tIK7oe8c-VE';} //@RoySquadRocks
 break;
 case 22:
-mydiv='Transylvania',imgur='dQfLncX.png',gdrv='1wwEIGabRJlyf8KqKHjVMI3nggaPNj3Id',stgCat=2,lastupdate='16/10/2023'
+mydiv='Transylvania',imgur='dQfLncX.png',gdrv='1rPwQcf2omuedO84afAb4LUSNIgwPtcNN',stgCat=2,lastupdate='16/10/2023'
 rng=(Math.floor(Math.random()*2));
 	if (rng==0) {ytVid='qHLnf7J0-uI';} //@RoySquadRocks
 	if (rng==1) {ytVid='abxmIIceX3c';} //@RoySquadRocks
 break;
 case 21:
-mydiv='Club_MFG',imgur='0edotiu.png',gdrv='1w1wVnBn-_sEr2K-wLCk9qHtDfqLWY5L6',stgCat=10,lastupdate='16/10/2023'
+mydiv='Club_MFG',imgur='0edotiu.png',gdrv='1et10q2qkggVfOB0ZnvD3QN-bfCrim4zf',stgCat=10,lastupdate='16/10/2023'
 rng=(Math.floor(Math.random()*6));
 	if (rng==0) {ytVid='Z4xqglmBWUk';} //@jewelmen10mugen87
 	if (rng==1) {ytVid='MaTlvasQLSU?si=eDSxTutsUc4Jekm4&start=20&end=70';} //@jewelmen10mugen87
@@ -713,19 +713,19 @@ rng=(Math.floor(Math.random()*6));
 	if (rng==9) {ytVid='S7GGNiTMNi0?si=YxEMr3NXsP_ts1in&start=15&end=65';} //@AyanoKimishima20
 break;
 case 20:
-mydiv='Radioactive_Maze',imgur='QEIiYs1.png',gdrv='1H3lheymzSV6WWoLL9_J0RPnds7u2uF15',stgCat=10,lastupdate='24/04/2015'
+mydiv='Radioactive_Maze',imgur='QEIiYs1.png',gdrv='1OaUFqhiotqlHusHBWdEiBNb8EdDgYfEL',stgCat=10,lastupdate='24/04/2015'
 	ytVid='n_W_9ds9kuo'; //@MaycolGamer026
 break;
 case 19:
-mydiv='Stage_Cammy',imgur='WsinSDY.png',gdrv='1qUvUCsJ6-cTF8t-pkE57qcuP7ttEiaO9',stgCat=11,lastupdate='20/05/2015'
+mydiv='Stage_Cammy',imgur='WsinSDY.png',gdrv='1XuiCLOKpj_HzAO8adyw9BKeYRmHjJ7JF',stgCat=11,lastupdate='20/05/2015'
 	ytVid='ewO9Au-pz28'; //@Macaulyn_97
 break;
 case 18:
-mydiv='CDB',imgur='AaxPzr9.gif',gdrv='193jWOMqr2J3k5F0nyUbPEQGEmFtenT-p',stgCat=10,lastupdate='18/05/2015'
+mydiv='CDB',imgur='AaxPzr9.gif',gdrv='1dJPEyxCYoiAXhLyKxWZ9QKwLm-J3VM6H',stgCat=10,lastupdate='18/05/2015'
 	ytVid='lxuzFYhnJbI?si=9TgFK-geJ60x3wd_&start=14&end=64'; //@jewelmen10mugen87
 break;
 case 17:
-mydiv='Death_Star_3',imgur='tieF0Cw.png',gdrv='1cy-n32Funvw1ktwXoMU5_OX3Ox6D0kfk',stgCat=10,lastupdate='21/05/2015'
+mydiv='Death_Star_3',imgur='tieF0Cw.png',gdrv='1chJ9Jdc6fElt6NCxGhLlcO-FfcCGo58b',stgCat=10,lastupdate='21/05/2015'
 rng=(Math.floor(Math.random()*6));
 	if (rng==0) {ytVid='L8Cul4QmPJs';} //@Macaulyn_97
 	if (rng==1) {ytVid='HgYddw8PxdY';} //@Macaulyn_97
@@ -752,14 +752,14 @@ rng=(Math.floor(Math.random()*6));
 	if (rng==5) {ytVid='gnrP1gUCkSo?si=uHL1U9yYKpHhpsyB&start=1622&end=1672';} //@GuiSantosMUGEN
 break;
 case 14:
-mydiv='Stage_Etna',imgur='wUfekDC.png',gdrv='13vZUJmD97XnsU5JMdwdutcUniuPr6Pd5',stgCat=11,lastupdate='20/05/2015',zpoints=10000
+mydiv='Stage_Etna',imgur='wUfekDC.png',gdrv='1e9o1qvOMU85JQqB9X6d8LY5Wz1CMJWJn',stgCat=11,lastupdate='20/05/2015',zpoints=10000
 break;
 case 13:
-mydiv='Ulu_City',imgur='RnyPbox.gif',gdrv='1RdyfNVA4Dx7yAjUUewun8EhSeD6DGqhH',stgCat=9,lastupdate='11/09/2016'
+mydiv='Ulu_City',imgur='RnyPbox.gif',gdrv='1hmyu9iAokdA_dtkxDcnaEDg9X4dqyAH1',stgCat=9,lastupdate='11/09/2016'
 	ytVid='OKAqd3PZAP0?si=AjQKWlenIvDe777z&start=65&end=115'; //@MrSaut96
 break;
 case 12:
-mydiv='GORN',imgur='3zvtOl9.png',gdrv='1I96lvaw2ZqwwlzyCh9GiD7pmgYvaMrqs',stgCat=10,lastupdate='25/05/2015'
+mydiv='GORN',imgur='3zvtOl9.png',gdrv='1Kig25Pt-uqPvp-Ugfv5WeLR1BK9Z6SaT',stgCat=10,lastupdate='25/05/2015'
 	ytVid='bWKv7CUT5EI'; //@Macaulyn_97
 break;
 case 11:
@@ -773,7 +773,7 @@ mydiv='Crystal_Forest',imgur='b3DTdKy.png',gdrv='1alZm1osFH0AHHDydXTEmkzgAwShPHv
 	ytVid='EYIMYXpiilQ'; //@PerryMason123
 break;
 case 9:
-mydiv='Slim_Subway_Smash',imgur='ZMRsPYv.png',gdrv='11YnMUNCEu9_eMTGoxUSn6WWSDZPI6C4t',stgCat=1,lastupdate='27/01/2010'
+mydiv='Slim_Subway_Smash',imgur='ZMRsPYv.png',gdrv='1C8MIhakHz7COLHkWDZVg5kVM9reDL8Vf',stgCat=1,lastupdate='27/01/2010'
 rng=(Math.floor(Math.random()*6));
 	if (rng==0) {ytVid='CZ3BineK6TY';} //@PerryMason123
 	if (rng==1) {ytVid='So03mv6tE2U?si=pIanbh_HKSoszf_2&start=12&end=62';} //@jewelmen10mugen87
@@ -790,19 +790,19 @@ mydiv='Abadox',imgur='Ov5zTi6.png',gdrv='1bmRBeV4_jMrJ7EOG6gK5JUuBauTSyA1n',stgC
 	ytVid='I8dFgjHwqNE?si=-j47x-Ew_aFKYVdy&start=70&end=120'; //@PEG
 break;
 case 6:
-mydiv='Burning_Arena',imgur='Yfl1Ngj.png',gdrv='1LWy90J1QSC9Ljs6mNy4bpv7l-SQ7B7Sa',stgCat=9,lastupdate='19/05/2015'
+mydiv='Burning_Arena',imgur='Yfl1Ngj.png',gdrv='1HfK2_wSwx8yiUCAYLc3A-vP9FGJ-n-xh',stgCat=9,lastupdate='19/05/2015'
 rng=(Math.floor(Math.random()*2));
 	if (rng==0) {ytVid='c5IEhFxgLLs';} //@DemonkaiMugen
 	if (rng==1) {ytVid='QyoZvvgc8cU';} //@gregcarmell8222		
 break;
 case 5:
-mydiv='Hazard_Tank',imgur='byemFHj.gif',gdrv='17nvOuqdoREYJoPy1yhXLXxUleRFkTFCt',stgCat=8,lastupdate='24/05/2015'
+mydiv='Hazard_Tank',imgur='byemFHj.gif',gdrv='1EdryGg2n2LTsivArdAgvzOoG30r5LUIx',stgCat=8,lastupdate='24/05/2015'
 rng=(Math.floor(Math.random()*2));
 	if (rng==0) {ytVid='BAVli371mPo?si=Dy_VJW0YO5wH_O44&start=14&end=64';} //@trackiesthead1563
 	if (rng==1) {ytVid='JK83Z7o8DE8';} //@RoySquadRocks
 break;
 case 4:
-mydiv='Vegetable_Valley',imgur='L0okcXj.gif',gdrv='168fKeVWT3Wz8ZsiH15brYFZePJ3WvsLz',stgCat=7,lastupdate='11/09/2016'
+mydiv='Vegetable_Valley',imgur='L0okcXj.gif',gdrv='1Lmgv5-JfQRr696neSsuJvNrGmHWPlHqT',stgCat=7,lastupdate='11/09/2016'
 rng=(Math.floor(Math.random()*6));
 	if (rng==0) {ytVid='TWjBeXqD8dA';} //@Poyomousy
 	if (rng==1) {ytVid='FBIktQkXfyg';} //@Thekronick900
@@ -821,7 +821,7 @@ rng=(Math.floor(Math.random()*2));
 	if (rng==1) {ytVid='fpJ0iCElGV0';} //@RoySquadRocks
 break;
 case 1:
-mydiv='Genostages',imgur='VTTE2gJ.gif',gdrv='1sUUQGAlS_eAuu_OMKyW-2Qk_X0io-Pf3',stgCat=10,lastupdate='14/06/2008'
+mydiv='Genostages',imgur='VTTE2gJ.gif',gdrv='1UUZ965PzZBUHvBoTObnfXddHQaI4XjVk',stgCat=10,lastupdate='14/06/2008'
 break;
 case 0:
 mydiv=''
